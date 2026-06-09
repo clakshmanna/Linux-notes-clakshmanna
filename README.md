@@ -1,4 +1,5 @@
 
+
 # Linux
 
 Welcome to the Linux Repo!.. This repository is your complete resource for mastering Linux fundamentals, structure, distributions, setup, and more. Each topic is covered in detail in separate markdown files.
@@ -128,3 +129,4 @@ Welcome to the Linux Repo!.. This repository is your complete resource for maste
 | [16-environment-variables.md](./16-environment-variables.md)       | Environment Variables | Covers setting, viewing, using, removing, and persistent variables.                     |
 | [17-ssh-remote-access.md](./17-ssh-remote-access.md)               | SSH & Remote Access   | Explains SSH login, SCP file transfer, key generation, and agent forwarding.            |
 | [18-shortcuts-tips.md](./18-shortcuts-tips.md)                     | Shortcuts & Tips      | Lists useful shell shortcuts, history, editing, and productivity tips.                  |
+=======
